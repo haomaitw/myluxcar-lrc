@@ -26,6 +26,10 @@ int i = l.indexAt(clock.now(SystemClock.elapsedRealtime()));
 ./test.sh
 ```
 
+## 參與
+
+參與方式見 [CONTRIBUTING](CONTRIBUTING.md)，安全問題見 [SECURITY](SECURITY.md)。所有公開專案的入口為 [myluxcar-community](https://github.com/haomaitw/myluxcar-community)。
+
 ## 授權
 
 [Apache License 2.0](LICENSE)。
