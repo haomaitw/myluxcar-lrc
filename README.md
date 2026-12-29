@@ -1,3 +1,14 @@
+<p align="center"><img src="images/banner.png" alt="MyLuxCar LRC 同步歌詞解析" width="100%"></p>
+
+<p align="center">
+<a href="#使用"><b>使用</b></a>　・　
+<a href="#測試"><b>測試</b></a>　・　
+<a href="#參與"><b>參與</b></a>　・　
+<a href="https://github.com/haomaitw/myluxcar-community"><b>社群</b></a>
+</p>
+
+[![自動檢查](https://github.com/haomaitw/myluxcar-lrc/actions/workflows/test.yml/badge.svg)](https://github.com/haomaitw/myluxcar-lrc/actions/workflows/test.yml)
+
 # MyLuxCar LRC
 
 LRC 同步歌詞解析，純 Java 11，沒有其他相依。
